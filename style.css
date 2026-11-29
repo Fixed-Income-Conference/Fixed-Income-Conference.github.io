@@ -592,3 +592,121 @@ nav.site { font-size:1rem; }
 main a { overflow-wrap:anywhere; }
 figure.chart { overflow-x:auto; }
 figure.chart svg { min-width:600px; }
+
+/* Conference visual refinement */
+:root {
+  --accent: #285f80;
+  --ink: #202d3b;
+  --ink-soft: #556575;
+  --rule: #dfe6eb;
+  --rule-firm: #c6d3dc;
+}
+
+.wrap {
+  padding-top: 3.5rem;
+}
+
+header.site {
+  padding-top: 1.25rem;
+  border-top: 3px solid var(--accent);
+  margin-bottom: 2.75rem;
+}
+
+.site-name {
+  font-size: clamp(1.9rem, 4.5vw, 2.5rem);
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+}
+
+nav.site {
+  margin-top: 1.4rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--rule);
+  gap: 0.65rem 1.65rem;
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+nav.site a[aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.45em;
+}
+
+main h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.8rem, 4vw, 2.2rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.22;
+}
+
+.lede {
+  max-width: 40rem;
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+h2.section {
+  margin-top: 2.75rem;
+  margin-bottom: 1.1rem;
+  padding-bottom: 0.65rem;
+  color: var(--accent);
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  text-transform: none;
+}
+
+h2#next-conference {
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 3.5vw, 1.85rem);
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+p.meta, .paper .meta {
+  color: var(--accent);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.call-link {
+  padding: 0.65rem 1.05rem;
+  border-radius: 3px;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.call-link:hover, .call-link:focus-visible {
+  background: #1e4b66;
+  color: white;
+}
+
+.paper {
+  padding: 1.8rem 0;
+}
+
+.paper .title {
+  font-size: 1.25rem;
+}
+
+.paper .actions {
+  margin-top: 0.7rem;
+}
+
+figure.chart {
+  margin: 2.5rem 0;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--rule);
+}
+
+@media (max-width: 44rem) {
+  body { padding: 0 1.25rem; }
+  .wrap { padding-top: 1.75rem; }
+  header.site { margin-bottom: 2rem; }
+  nav.site { column-gap: 1.2rem; font-size: 0.9rem; }
+  .lede { font-size: 1.08rem; }
+}
