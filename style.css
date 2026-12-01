@@ -710,3 +710,40 @@ figure.chart {
   nav.site { column-gap: 1.2rem; font-size: 0.9rem; }
   .lede { font-size: 1.08rem; }
 }
+
+/* Site footer: organizers, contact, disclaimer.
+   ink-soft rather than ink-faint so the small text stays legible. */
+footer.site {
+  margin-top: 4rem;
+  border-top: 1px solid var(--rule-firm);
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+footer.site p { margin: 0 0 0.7rem; }
+footer.site a { overflow-wrap: anywhere; }
+
+/* Logo row: under the overview on the home page, in the footer on the
+   other pages. The seals are round and the Bank of Canada logo is a wide
+   wordmark, so the seals are set taller to balance them, as on the call
+   for papers letterhead. */
+.logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem 2rem;
+}
+.logos a { display: block; }
+.logos img { display: block; width: auto; height: 3.75rem; }
+.logos img.wordmark { height: 2.25rem; }
+
+main .logos { margin: 2rem 0 3.5rem; }
+main .logos img { height: 4.25rem; }
+main .logos img.wordmark { height: 2.5rem; }
+
+footer.site .logos { margin-bottom: 1.4rem; }
+
+@media (max-width: 44rem) {
+  .logos { column-gap: 1.5rem; }
+  main .logos img { height: 3.75rem; }
+  main .logos img.wordmark { height: 2.25rem; }
+}
