@@ -1,0 +1,6 @@
+# GitHub Pages builds this site with Jekyll. The HTML pages have no front
+# matter, so Jekyll copies them unchanged. Files listed here stay in the
+# repository but are not published on the website.
+exclude:
+  - CLAUDE.md
+  - README.md
