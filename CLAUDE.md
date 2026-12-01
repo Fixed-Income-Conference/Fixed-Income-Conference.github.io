@@ -10,6 +10,7 @@ Website of the Conference on Fixed Income Markets (Bank of Canada, FRB Chicago, 
 - A few milestone commits with descriptive messages. No `Co-Authored-By` lines.
 - Every committed file is public on GitHub. Files are also published on the website unless `_config.yml` excludes them (it excludes `CLAUDE.md` and `README.md`). Working notes and the original logo files stay local (`.git/info/exclude`).
 - The HTML files use CRLF line endings; preserve them.
+- Before pushing structural changes (new files, `_config.yml`, anything Jekyll might touch), run `jekyll build --destination <temp dir>` (Jekyll 3.10, as on GitHub Pages) and check that tracked files come out unchanged. Build outside the repo so no `_site/` appears.
 
 ## Structure
 
