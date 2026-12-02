@@ -34,7 +34,7 @@ The header, menu and footer are copied into every page. Change them in all five 
 
 1. **Call for papers:** add the PDF to `conferences/` (for example `2029-11th-call-for-papers.pdf`) and update `call-for-papers.html`: title, theme, dates, venue, topics, deadline, keynote speakers, program committee and PDF link.
 2. **Home page:** update the next-conference panel in `index.html`: heading, theme, dates, venue, deadline and keynote speakers.
-3. **Contact address:** it belongs to the host (currently the Federal Reserve Bank of Chicago). Update it in the footer of every page, including `404.html`, and in the "Submit a paper" section of the call for papers.
+3. **Contact address:** the site uses `contact@fixed-income-conference.org`, which forwards to the current host's inbox (FRB Chicago for 2027). The forward is set at Dynadot, where the domain is registered. When the host rotates, point it to the new host's inbox and send a test email. Also update the host's own address in the "Submit a paper" section of the call for papers.
 4. **When submissions close:** in the home page panel, replace the deadline with "Submissions are closed. The program will be posted here in [month year]."
 5. **After the conference:** add the program PDF to `conferences/` and a new entry at the top of the list in `past-conferences.html`. Copy an existing entry: year, title, date and venue, theme, summary and links. Update "The series" if the organizers change.
 6. **Publications:** when the publication record is refreshed, update the figures, the "Data as of" date and the charts in `publications.html`. The charts are hand-written SVG, so each bar's height, position and label are set by hand.

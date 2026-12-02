@@ -18,7 +18,7 @@ Website of the Conference on Fixed Income Markets (Bank of Canada, FRB Chicago, 
 - Header, nav and footer are copied into every page; change all five together. Exception: the home page shows the logo row under the overview, not in the footer.
 - `style.css`: original rules first, then labeled override blocks at the end (visual refresh, design review fixes). Put new changes in such a block. No JavaScript, analytics or external resources.
 - Don't rename the PDFs in `conferences/`; they are linked externally.
-- The contact address belongs to the current host (FRB Chicago for 2027). When the host rotates, update it in every footer (including `404.html`) and in the call for papers text.
+- The contact address in every footer is `contact@fixed-income-conference.org`. It forwards (Dynadot) to the current host's inbox (FRB Chicago for 2027); when the host rotates, repoint the forward. The "Submit a paper" text in the call for papers gives the host's own address; update it there.
 
 ## Writing rules
 
